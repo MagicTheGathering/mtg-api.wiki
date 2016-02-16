@@ -1,0 +1,2 @@
+#What is the Magic: The Gathering API?
+The Magic: The Gathering API is the ultimate resource for developers. It provides up to date data pulled from [mtgjson.com](http://www.mtgjson.com/) and other MTG resources such as [The Gatherer](http://gatherer.wizards.com/Pages/Default.aspx).
